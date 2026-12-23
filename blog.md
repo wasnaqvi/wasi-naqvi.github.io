@@ -13,7 +13,8 @@ body_class: journal
     <nav class="r-toc" aria-label="On this page">
       <a href="#reads">Reads &amp; Leads</a>
       <a href="#baghdad-to-babylon">Baghdad to Babylon</a>
-      <a href="#isfahan">Isfahan</a>
+      <a href="#esfahan">Esfahan</a>
+      <a href="#karachi">Karachi</a>
       <a href="#looking-up">Looking exactly up</a>
       <a href="#after-dark">After dark</a>
       <a href="#out-walking">Everybody out walking</a>
@@ -112,38 +113,67 @@ body_class: journal
     </div>
   </article>
 
-  <article class="essay" id="isfahan">
+  <article class="essay" id="esfahan">
     <header class="essay-cover cover-bridge">
-      <a href="{{ '/Website_Pictures/Isfahan/bridge_night.jpg' | relative_url }}" data-lightbox><img src="{{ '/Website_Pictures/Isfahan/bridge_night.jpg' | relative_url }}" srcset="{{ '/Website_Pictures/Isfahan/small/bridge_night.jpg' | relative_url }} 1000w, {{ '/Website_Pictures/Isfahan/bridge_night.jpg' | relative_url }} 2200w" sizes="100vw" alt="People walking across a brick bridge at night between two rows of glowing arches" loading="lazy" decoding="async"></a>
-      <h3>Isfahan <span>is half the world</span></h3>
+      <a href="{{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }}" data-lightbox><img src="{{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }}" srcset="{{ '/Website_Pictures/Esfahan/small/bridge_night.jpg' | relative_url }} 1000w, {{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }} 2200w" sizes="100vw" alt="People walking across a brick bridge at night between two rows of glowing arches" loading="lazy" decoding="async"></a>
+      <h3>Esfahan <span>is half the world</span></h3>
     </header>
 
     <div class="strip" style="--sum:2.656">
-      {% include trip.html d="Isfahan" n="mountain" r="1.328" alt="A bare mountain above mud-brick walls, all in amber light" %}
-      {% include trip.html d="Isfahan" n="half_the_world" r="1.328" alt="A sign in Persian and English: Isfahan is Half the World, Persian proverb" %}
+      {% include trip.html d="Esfahan" n="mountain" r="1.328" alt="A bare mountain above mud-brick walls, all in amber light" %}
+      {% include trip.html d="Esfahan" n="half_the_world" r="1.328" alt="A sign in Persian and English with the proverb: Esfahan is half the world" %}
     </div>
     <div class="strip" style="--sum:3.012">
-      {% include trip.html d="Isfahan" n="brick_church" alt="A brick church dome with a cross, behind trees and shopfronts" %}
-      {% include trip.html d="Isfahan" n="church_street" alt="A street corner with a church dome under a wide blue sky" %}
-      {% include trip.html d="Isfahan" n="church_interior" alt="Inside a church painted floor to dome, chandeliers alight" %}
-      {% include trip.html d="Isfahan" n="fresco" alt="A painted wall of the Last Judgement above a band of gold and flowers" %}
+      {% include trip.html d="Esfahan" n="brick_church" alt="A brick church dome with a cross, behind trees and shopfronts" %}
+      {% include trip.html d="Esfahan" n="church_street" alt="A street corner with a church dome under a wide blue sky" %}
+      {% include trip.html d="Esfahan" n="church_interior" alt="Inside a church painted floor to dome, chandeliers alight" %}
+      {% include trip.html d="Esfahan" n="fresco" alt="A painted wall of the Last Judgement above a band of gold and flowers" %}
     </div>
     <div class="strip" style="--sum:2.931">
-      {% include trip.html d="Isfahan" n="square_reflection" r="0.850" alt="A mosque and its minarets reflected in the pool of a great square" %}
-      {% include trip.html d="Isfahan" n="wasi_square" r="1.328" alt="Wasi in the gardens of the square, the mosque behind" %}
-      {% include trip.html d="Isfahan" n="laptop_fountain" alt="A laptop open on a paper beside the fountains of the square" %}
+      {% include trip.html d="Esfahan" n="square_reflection" r="0.850" alt="A mosque and its minarets reflected in the pool of a great square" %}
+      {% include trip.html d="Esfahan" n="wasi_square" r="1.328" alt="Wasi in the gardens of the square, the mosque behind" %}
+      {% include trip.html d="Esfahan" n="laptop_fountain" alt="A laptop open on a paper beside the fountains of the square" %}
     </div>
     <div class="strip" style="--sum:3.012">
-      {% include trip.html d="Isfahan" n="lunch" alt="Lunch on a wooden balcony among the trees" %}
-      {% include trip.html d="Isfahan" n="carriage" alt="A horse and carriage crossing the square in late sun" %}
-      {% include trip.html d="Isfahan" n="archway" alt="The square seen through a dark brick archway at dusk" %}
-      {% include trip.html d="Isfahan" n="iwan" alt="A vaulted iwan patterned in brick and blue tile" %}
+      {% include trip.html d="Esfahan" n="lunch" alt="Lunch on a wooden balcony among the trees" %}
+      {% include trip.html d="Esfahan" n="carriage" alt="A horse and carriage crossing the square in late sun" %}
+      {% include trip.html d="Esfahan" n="archway" alt="The square seen through a dark brick archway at dusk" %}
+      {% include trip.html d="Esfahan" n="iwan" alt="A vaulted iwan patterned in brick and blue tile" %}
     </div>
     <figure class="photo essay-film">
-      <video controls playsinline preload="metadata" poster="{{ '/Website_Pictures/Isfahan/concert_poster.jpg' | relative_url }}" aria-label="A concert: musicians on a stage built of arches and stairs">
-        <source src="{{ '/Website_Pictures/Isfahan/concert.mp4' | relative_url }}" type="video/mp4">
+      <video controls playsinline preload="metadata" poster="{{ '/Website_Pictures/Esfahan/concert_poster.jpg' | relative_url }}" aria-label="A concert: musicians on a stage built of arches and stairs">
+        <source src="{{ '/Website_Pictures/Esfahan/concert.mp4' | relative_url }}" type="video/mp4">
       </video>
+      <figcaption>I was born too late for Mohammed Reza but just in time for Homayoun.</figcaption>
     </figure>
+  </article>
+
+  <article class="essay" id="karachi">
+    <header class="essay-cover cover-karachi">
+      <a href="{{ '/Website_Pictures/Karachi/snack_stall.jpg' | relative_url }}" data-lightbox><img src="{{ '/Website_Pictures/Karachi/snack_stall.jpg' | relative_url }}" srcset="{{ '/Website_Pictures/Karachi/small/snack_stall.jpg' | relative_url }} 1000w, {{ '/Website_Pictures/Karachi/snack_stall.jpg' | relative_url }} 2200w" sizes="100vw" alt="A street vendor filling a paper bag beside a tall pile of fried snacks" loading="lazy" decoding="async"></a>
+      <h3>Karachi: <span>The food is to die for.....<wbr>but you might actually die here.</span></h3>
+    </header>
+
+    <div class="strip" style="--sum:2.259">
+      {% include trip.html d="Karachi" n="biryani" alt="A friend about to start on a large plate of biryani" %}
+      {% include trip.html d="Karachi" n="paratha_shop" alt="A cook rolling dough at a roadside griddle under a big tree" %}
+      {% include trip.html d="Karachi" n="juice_cart" alt="A sugarcane juice cart painted with houses and a waterfall" %}
+    </div>
+    <div class="strip" style="--sum:3.012">
+      {% include trip.html d="Karachi" n="water_carrier" alt="A man carrying a full leather water bag between parked motorbikes" %}
+      {% include trip.html d="Karachi" n="horse" alt="A black horse dressed in red and gold cloth" %}
+      {% include trip.html d="Karachi" n="khorasan_road" alt="A tiled street sign in English and Urdu: Khorasan Road" %}
+      {% include trip.html d="Karachi" n="portrait_print" alt="A signed black and white portrait photograph in a dark frame" %}
+    </div>
+    <div class="strip" style="--sum:3.284">
+      {% include trip.html d="Karachi" n="nasa_shirt" alt="A black shirt with the NASA logo reworked to read nasha in Urdu" %}
+      <figure class="photo" style="--r:1.778">
+        <video controls playsinline preload="metadata" poster="{{ '/Website_Pictures/Karachi/guitar_poster.jpg' | relative_url }}" aria-label="Wasi and a friend playing guitar at home, filmed from behind a keyboard">
+          <source src="{{ '/Website_Pictures/Karachi/guitar.mp4' | relative_url }}" type="video/mp4">
+        </video>
+      </figure>
+      {% include trip.html d="Karachi" n="face_terminal" alt="Wasi and a friend caught on the screen of a face recognition terminal" %}
+    </div>
   </article>
 
   <article class="chapter" id="looking-up">

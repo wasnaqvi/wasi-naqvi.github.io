@@ -713,6 +713,17 @@ body.journal { --gutter: clamp(0.8rem, 1.6vw, 1.8rem); }
 /* The bridge glows in the upper half of its picture. */
 .cover-bridge img { object-position: 50% 32%; }
 
+/* A busy daylight street: shade the side the words sit on. */
+.cover-karachi img { object-position: 50% 62%; }
+.cover-karachi a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(14, 11, 22, 0.86), rgba(14, 11, 22, 0.6) 34%, transparent 62%);
+}
+.cover-karachi h3 { align-self: center; }
+.cover-karachi span { max-width: 13em; font-size: 0.42em; line-height: 1.15; }
+
 /* A strip is one justified row: widths follow each photo's own proportions
    (--r, width over height), so every picture is whole and all heights match.
    A row fills the window but never grows taller than it (--sum adds up --r). */
@@ -733,6 +744,17 @@ body.journal { --gutter: clamp(0.8rem, 1.6vw, 1.8rem); }
 /* Film: edge to edge, whole frame visible. */
 .essay .essay-film { margin-top: 0.8rem; background: #000; }
 .essay .essay-film video { width: 100%; max-height: 100vh; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 0; }
+.essay .essay-film figcaption {
+  margin: 0;
+  padding: clamp(1.1rem, 2.2vw, 2rem) var(--gutter) 0;
+  background: var(--night);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.45rem, 0.9rem + 1.8vw, 2.7rem);
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--cream);
+}
 
 /* One picture as tall as the window, its words large beside it. */
 .lead-photo {
@@ -838,11 +860,13 @@ body.journal { --gutter: clamp(0.8rem, 1.6vw, 1.8rem); }
   .lead-photo .photo img { width: 100%; max-height: none; }
   .lead-caption { margin-top: 1.2rem; }
   .essay-cover { height: 78vh; height: 78svh; }
+  .cover-karachi h3 { align-self: flex-start; }
+  .cover-karachi a::after { background: linear-gradient(rgba(14, 11, 22, 0.85), rgba(14, 11, 22, 0.55) 38%, transparent 62%); }
 
   /* Essay: two to a row, landscapes and leftovers full width. */
   .essay .strip { flex-wrap: wrap; gap: 0.6rem; margin-top: 0.6rem; }
   .essay .strip > * { flex: 1 1 calc(50% - 0.3rem); }
-  .essay .strip > [style*="1.328"] { flex-basis: 100%; order: -1; }
+  .essay .strip > :is([style*="1.328"], [style*="1.778"]) { flex-basis: 100%; order: -1; }
   .essay .strip > [style*="0.850"] img { aspect-ratio: 0.753; } /* pairs with a 3:4 */
   .essay-pano { margin-block: 0.6rem; }
 

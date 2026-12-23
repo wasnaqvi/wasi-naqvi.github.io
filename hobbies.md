@@ -44,7 +44,7 @@ body_class: research software
     <canvas class="planet-px" width="48" height="48" aria-hidden="true"></canvas>
     <span class="planet-label">
       <span class="planet-name">Meromixis</span>
-      <span class="planet-desc">Something is stratifying beneath the surface. I would tell you what, but some layers are better left undisturbed until they are ready to mix. For now: it concerns depth, it concerns patience, and it has been quietly accumulating in a repository you are welcome to peer into, though you will find it politely uncommunicative.</span>
+      <span class="planet-desc">Climate models that test whether a sub-Neptune’s atmosphere can settle into layers like a lake that never mixes, hiding gases such as ammonia from our telescopes.</span>
     </span>
   </a>
 
