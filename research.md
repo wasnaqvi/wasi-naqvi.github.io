@@ -236,4 +236,13 @@ body_class: research research-doc
       interchangeable. A uniform, open sub-Neptune library replaces that assumption with data that can
       legitimately be compared. And composition is our most direct probe of how these planets formed:
       metallicity and the carbon-to-oxygen ratio record where in a disk a planet assembled, while mean
-      molecular weig
+      molecular weight separates a thin hydrogen layer over a rocky core from a deep, volatile-rich interior.
+    </p>
+    <p>
+      The same measurements decide how the next decade of telescope time is spent. Knowing how many planets
+      must be observed, and at what precision, before a trend is detectable is the question Ariel faces now.
+    </p>
+  </div>
+</section>
+
+<script src="{{ '/assets/research-planets.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

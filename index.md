@@ -31,8 +31,7 @@ body_class: landing
       </div>
       <div class="landing-buttons">
         <a class="btn primary" href="{{ '/research/' | relative_url }}">My Research</a>
-        <a class="btn" href="{{ '/blog/' | relative_url }}">Blog</a>
-        <a class="btn" href="{{ '/reads/' | relative_url }}">Reads &amp; Leads</a>
+        <a class="btn" href="{{ '/blog/' | relative_url }}">Blog &amp; Reads</a>
         <a class="btn" href="https://github.com/wasnaqvi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn" href="https://astrobites.org/author/wnaqvi/" target="_blank" rel="noopener noreferrer">Astrobites</a>
       </div>
@@ -60,7 +59,7 @@ body_class: landing
   </div>
   <div class="log-grid">
     <a class="log-card has-thumb reveal visible" href="https://astrobites.org/2026/08/13/the-dying-of-the-light/" target="_blank" rel="noopener noreferrer">
-      <img class="log-thumb" src="{{ '/Website_Pictures/DyingLight.jpeg' | relative_url }}" alt="The Dying of the Light">
+      <img class="log-thumb thumb-top" src="{{ '/Website_Pictures/DyingLight.jpeg' | relative_url }}" alt="The Dying of the Light">
       <span class="log-date">August 13, 2026</span>
       <span class="log-title">The Dying of the Light</span>
       <span class="log-snippet">Funding cuts are switching off telescopes while orbital data centres brighten the sky. On what we stand to lose, and what can still be done about it.</span>

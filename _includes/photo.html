@@ -1,0 +1,6 @@
+<figure class="photo{% if include.class %} {{ include.class }}{% endif %}">
+  <a href="{{ include.src | prepend: '/Website_Pictures/' | relative_url }}" data-lightbox>
+    <img src="{{ include.src | prepend: '/Website_Pictures/' | relative_url }}" alt="{{ include.alt }}"{% if include.w %} width="{{ include.w }}" height="{{ include.h }}"{% endif %} loading="lazy" decoding="async">
+  </a>
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>
