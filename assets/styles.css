@@ -661,26 +661,140 @@ a:hover { color: #ffe3b3; text-decoration-color: currentColor; }
   border-radius: 12px;
 }
 
-/* ---------- Blog entries ---------- */
-.blog-entry { scroll-margin-top: 5.5rem; }
-.blog-entry h3 {
-  margin: 0.2rem 0 0.7rem;
-  font-size: clamp(2rem, 3.4vw, 2.7rem);
-  line-height: 1.1;
-}
-.blog-entry > p { max-width: 68ch; }
+/* ---------- Blog: photo essay and chapters ---------- */
+body.journal { overflow-x: clip; }
 
-/* Photo grids: every picture shares the 3:4 frame of the originals;
-   a landscape one takes two columns at the same height. */
-.photos {
-  display: grid;
-  grid-auto-flow: dense;
-  gap: 1rem;
-  margin-top: 1.8rem;
+/* Essays and chapters use the whole window; --gutter is their only margin. */
+body.journal { --gutter: clamp(0.8rem, 1.6vw, 1.8rem); }
+.essay, .chapter { width: 100vw; margin-inline: calc(50% - 50vw); }
+.essay { padding-bottom: 1rem; }
+.essay + .essay { margin-top: clamp(3rem, 7vw, 6rem); }
+
+.essay, .chapter { scroll-margin-top: 5rem; }
+
+/* Cover: the avenue at sunset, melting into the night at both ends. */
+.essay-cover {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  height: max(480px, 96vh);
+  margin-top: 1.5rem;
+  padding: clamp(5rem, 13vh, 8rem) clamp(1.2rem, 7vw, 7rem);
 }
-.photos-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 1.4rem; }
-.photos-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.photos-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.essay-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 44%;
+  -webkit-mask-image: linear-gradient(transparent, #000 20%, #000 84%, transparent);
+  mask-image: linear-gradient(transparent, #000 20%, #000 84%, transparent);
+}
+.essay-cover a { position: absolute; inset: 0; cursor: zoom-in; }
+.essay-cover h3 {
+  position: relative;
+  pointer-events: none;
+  margin: 0;
+  font-size: clamp(2.7rem, 7vw, 6.2rem);
+  font-weight: 600;
+  line-height: 1;
+  color: #fff4e0;
+  text-shadow: 0 3px 30px rgba(40, 12, 10, 0.65);
+}
+.essay-cover span {
+  display: block;
+  margin-top: 0.18em;
+  font-size: 0.56em;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* The bridge glows in the upper half of its picture. */
+.cover-bridge img { object-position: 50% 32%; }
+
+/* A strip is one justified row: widths follow each photo's own proportions
+   (--r, width over height), so every picture is whole and all heights match.
+   A row fills the window but never grows taller than it (--sum adds up --r). */
+.strip {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: min(100% - 2 * var(--gutter), var(--sum) * 86vh);
+  margin: 0.8rem auto 0;
+}
+.strip > * { flex: var(--r) 1 0; min-width: 0; }
+.strip .photo img, .strip .photo video { height: auto; aspect-ratio: var(--r); }
+
+.essay-pano { margin-block: 0.8rem; }
+.essay-pano .photo a { border: 0; border-radius: 0; }
+.essay-pano .photo img { height: auto; aspect-ratio: 3.29; }
+
+/* Film: edge to edge, whole frame visible. */
+.essay .essay-film { margin-top: 0.8rem; background: #000; }
+.essay .essay-film video { width: 100%; max-height: 100vh; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 0; }
+
+/* One picture as tall as the window, its words large beside it. */
+.lead-photo {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(1.4rem, 3.5vw, 4rem);
+  padding-inline: var(--gutter);
+}
+.lead-photo .photo { flex: none; max-width: 62%; }
+.lead-photo .photo img { width: auto; max-width: 100%; height: auto; max-height: 88vh; aspect-ratio: auto; }
+.lead-text { display: flex; flex-direction: column; justify-content: flex-end; }
+.lead-title {
+  margin: 0.4rem 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3rem, 7.4vw, 8rem);
+  font-weight: 600;
+  line-height: 0.95;
+  color: #fff4e0;
+}
+.lead-title em { display: block; margin-top: 0.15em; font-size: 0.6em; font-weight: 500; }
+.lead-caption {
+  margin: 2rem 0 0;
+  padding-top: 1.2rem;
+  border-top: 2px solid var(--terra);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 2.2rem);
+  line-height: 1.3;
+  color: var(--cream-soft);
+}
+
+.lead-caption:only-child { margin-block: auto; font-size: clamp(1.7rem, 1rem + 2vw, 3.2rem); }
+
+.chapter { margin-top: clamp(4.5rem, 9vw, 7.5rem); }
+.chapter > h3 {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin: 0 var(--gutter) 1.6rem;
+  font-size: clamp(2.4rem, 5.6vw, 5rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--amber);
+}
+.chapter > h3::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(194, 104, 61, 0.8), transparent);
+}
+.chapter .strip { gap: 1.2rem; margin-top: 2.2rem; }
+
+/* Written notes sit in the strip like another picture. */
+.note { align-self: center; padding: 0.5rem clamp(0.4rem, 1.6vw, 1.6rem); }
+.note p {
+  margin: 0.7rem 0 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 2.2rem);
+  line-height: 1.25;
+  color: var(--cream);
+}
+.note img { display: block; max-width: 100%; height: auto; margin-top: 1.4rem; border-radius: 12px; }
 
 .photo { position: relative; margin: 0; }
 .photo a {
@@ -717,34 +831,25 @@ a:hover { color: #ffe3b3; text-decoration-color: currentColor; }
 }
 .photo .ar { font-style: normal; font-size: 1.2em; white-space: nowrap; }
 
-.photo.wide { grid-column: span 2; }
-.photo.wide a { position: absolute; inset: 0; }
-.photo.wide img { height: 100%; aspect-ratio: auto; }
-
-/* Lead picture: large, with its caption set beside it. */
-.photo-feature {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: clamp(1.4rem, 3vw, 2.6rem);
-  align-items: end;
-  margin-top: 1.8rem;
-}
-.photo-feature img { height: auto; aspect-ratio: auto; }
-.photo-feature video { aspect-ratio: 16 / 9; }
-.photo-feature figcaption {
-  margin: 0;
-  padding-top: 1rem;
-  border-top: 2px solid var(--terra);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(1.25rem, 1rem + 0.7vw, 1.6rem);
-  line-height: 1.35;
-}
-
 @media (max-width: 760px) {
-  .photos-2, .photo-feature { grid-template-columns: 1fr; }
-  .photos-3, .photos-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
-  .photo.wide a { position: static; }
-  .photo.wide img { height: auto; aspect-ratio: 4 / 3; }
+  .strip { width: calc(100% - 2 * var(--gutter)); }
+  .lead-photo { flex-direction: column; }
+  .lead-photo .photo { max-width: none; }
+  .lead-photo .photo img { width: 100%; max-height: none; }
+  .lead-caption { margin-top: 1.2rem; }
+  .essay-cover { height: 78vh; height: 78svh; }
+
+  /* Essay: two to a row, landscapes and leftovers full width. */
+  .essay .strip { flex-wrap: wrap; gap: 0.6rem; margin-top: 0.6rem; }
+  .essay .strip > * { flex: 1 1 calc(50% - 0.3rem); }
+  .essay .strip > [style*="1.328"] { flex-basis: 100%; order: -1; }
+  .essay .strip > [style*="0.850"] img { aspect-ratio: 0.753; } /* pairs with a 3:4 */
+  .essay-pano { margin-block: 0.6rem; }
+
+  /* Chapters carry captions, so they read as one column. */
+  .chapter .strip { flex-direction: column; align-items: stretch; gap: 1.6rem; }
+  .chapter .strip > * { flex: none; }
+  .note { align-self: stretch; padding-inline: 0; }
 }
 
 /* ---------- Photo viewer ---------- */

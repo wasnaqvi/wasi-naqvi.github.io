@@ -1,6 +1,10 @@
-<figure class="photo{% if include.class %} {{ include.class }}{% endif %}">
+{%- comment -%}
+  src: path under Website_Pictures. r: width / height, sizes the photo within a .strip.
+  small: a narrower copy for srcset, with sw / bw the two widths in pixels.
+{%- endcomment -%}
+<figure class="photo{% if include.class %} {{ include.class }}{% endif %}"{% if include.r %} style="--r:{{ include.r }}"{% endif %}>
   <a href="{{ include.src | prepend: '/Website_Pictures/' | relative_url }}" data-lightbox>
-    <img src="{{ include.src | prepend: '/Website_Pictures/' | relative_url }}" alt="{{ include.alt }}"{% if include.w %} width="{{ include.w }}" height="{{ include.h }}"{% endif %} loading="lazy" decoding="async">
+    <img src="{{ include.src | prepend: '/Website_Pictures/' | relative_url }}"{% if include.small %} srcset="{{ include.small | prepend: '/Website_Pictures/' | relative_url }} {{ include.sw }}w, {{ include.src | prepend: '/Website_Pictures/' | relative_url }} {{ include.bw }}w" sizes="{{ include.sizes | default: '(max-width: 760px) 50vw, 420px' }}"{% endif %} alt="{{ include.alt }}"{% if include.w %} width="{{ include.w }}" height="{{ include.h }}"{% endif %} loading="lazy" decoding="async">
   </a>
   {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

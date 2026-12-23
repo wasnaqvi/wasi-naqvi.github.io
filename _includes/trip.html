@@ -1,0 +1,7 @@
+{%- comment -%} One essay photo. d: folder, n: file name, r: width / height (default 3:4 portrait). {%- endcomment -%}
+{%- assign r = include.r | default: "0.753" -%}
+{%- if r == "1.328" -%}{%- assign sw = 1000 -%}{%- assign bw = 1900 -%}{%- assign sizes = "(max-width: 760px) 100vw, 48vw" -%}
+{%- else -%}{%- assign sw = 760 -%}{%- assign bw = 1500 -%}{%- assign sizes = "(max-width: 760px) 50vw, 32vw" -%}{%- endif -%}
+{%- assign src = include.d | append: "/" | append: include.n | append: ".jpg" -%}
+{%- assign small = include.d | append: "/small/" | append: include.n | append: ".jpg" -%}
+{% include photo.html src=src small=small sw=sw bw=bw r=r alt=include.alt sizes=sizes %}
