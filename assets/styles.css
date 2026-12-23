@@ -710,8 +710,15 @@ body.journal { --gutter: clamp(0.8rem, 1.6vw, 1.8rem); }
   font-weight: 500;
 }
 
-/* The bridge glows in the upper half of its picture. */
-.cover-bridge img { object-position: 50% 32%; }
+/* The sign is the title: never crop its sides, and keep the heading for
+   screen readers only. */
+.essay-cover.cover-sign { height: min(96vh, 74vw); }
+.cover-sign img {
+  object-position: 50% 85%;
+  -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 86%, transparent);
+  mask-image: linear-gradient(transparent, #000 12%, #000 86%, transparent);
+}
+.cover-sign h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 /* A busy daylight street: shade the side the words sit on. */
 .cover-karachi img { object-position: 50% 62%; }

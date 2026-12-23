@@ -114,14 +114,14 @@ body_class: journal
   </article>
 
   <article class="essay" id="esfahan">
-    <header class="essay-cover cover-bridge">
-      <a href="{{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }}" data-lightbox><img src="{{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }}" srcset="{{ '/Website_Pictures/Esfahan/small/bridge_night.jpg' | relative_url }} 1000w, {{ '/Website_Pictures/Esfahan/bridge_night.jpg' | relative_url }} 2200w" sizes="100vw" alt="People walking across a brick bridge at night between two rows of glowing arches" loading="lazy" decoding="async"></a>
-      <h3>Esfahan <span>is half the world</span></h3>
+    <header class="essay-cover cover-sign">
+      <a href="{{ '/Website_Pictures/Esfahan/half_the_world.jpg' | relative_url }}" data-lightbox><img src="{{ '/Website_Pictures/Esfahan/half_the_world.jpg' | relative_url }}" srcset="{{ '/Website_Pictures/Esfahan/small/half_the_world.jpg' | relative_url }} 1000w, {{ '/Website_Pictures/Esfahan/half_the_world.jpg' | relative_url }} 2800w" sizes="100vw" alt="A sign in Persian and English with the proverb: Esfahan is half the world" loading="lazy" decoding="async"></a>
+      <h3>Esfahan</h3>
     </header>
 
-    <div class="strip" style="--sum:2.656">
+    <div class="strip" style="--sum:2.081">
       {% include trip.html d="Esfahan" n="mountain" r="1.328" alt="A bare mountain above mud-brick walls, all in amber light" %}
-      {% include trip.html d="Esfahan" n="half_the_world" r="1.328" alt="A sign in Persian and English with the proverb: Esfahan is half the world" %}
+      {% include trip.html d="Esfahan" n="bridge_night" alt="People walking across a brick bridge at night between two rows of glowing arches" %}
     </div>
     <div class="strip" style="--sum:3.012">
       {% include trip.html d="Esfahan" n="brick_church" alt="A brick church dome with a cross, behind trees and shopfronts" %}
