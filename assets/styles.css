@@ -145,8 +145,8 @@ body.landing {
 .nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
 .nav-link.active { color: var(--amber); }
 
-.nav-coffee {
-  padding: 0.42rem 1.05rem;
+.nav-cta {
+  padding: 0.42rem 1.35rem;
   border-radius: 999px;
   background: linear-gradient(120deg, var(--terra), var(--terra-dark));
   color: #fff7ed;
@@ -158,10 +158,11 @@ body.landing {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.nav-coffee:hover {
+.nav-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 26px rgba(154, 78, 44, 0.5);
 }
+.nav-cta[aria-current] { outline: 2px solid var(--amber); outline-offset: 3px; }
 
 .nav-toggle {
   display: none;

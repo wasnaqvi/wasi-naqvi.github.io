@@ -21,8 +21,7 @@
         <a class="nav-link{% if page.url == '/research/' %} active{% endif %}" href="{{ '/research/' | relative_url }}">Research</a>
         <a class="nav-link{% if page.url == '/blog/' %} active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog &amp; Reads</a>
         <a class="nav-link{% if page.url == '/hobbies/' %} active{% endif %}" href="{{ '/hobbies/' | relative_url }}">Research Software</a>
-        <a class="nav-link{% if page.url == '/cv/' %} active{% endif %}" href="{{ '/cv/' | relative_url }}">CV</a>
-        <a class="nav-coffee" href="https://ko-fi.com/qwasistellar" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+        <a class="nav-cta" href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
       </nav>
     </header>
 
@@ -39,6 +38,8 @@
         <a href="https://github.com/wasnaqvi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <span class="footer-dot">·</span>
         <a href="https://wasinaqvi.blogspot.com" target="_blank" rel="noopener noreferrer">Research Log</a>
+        <span class="footer-dot">·</span>
+        <a href="https://ko-fi.com/qwasistellar" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
       </div>
     </footer>
 
